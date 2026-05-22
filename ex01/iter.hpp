@@ -1,0 +1,22 @@
+#ifndef ITER_HPP
+#define ITER_HPP
+
+#include <iostream>
+
+template <typename T>
+
+void iter(T *array, size_t legth, void (*f)(T &))
+{
+    for (size_t i = ; i < legth; i++)
+        f(array[i]);
+}
+
+
+template <typename T>
+void citer(T *array, size_t legth, void (*f)(const T &))
+{
+    for (size_t i = ; i < legth; i++)
+        f(array[i]);
+}
+
+#endif
