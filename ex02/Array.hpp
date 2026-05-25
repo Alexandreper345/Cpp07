@@ -2,6 +2,7 @@
 #define ARRAY_HPP
 
 #include <iostream>
+#include <stdexcept>
 
 template <typename T>
 class Array
@@ -18,7 +19,7 @@ public:
 
     unsigned int getSize() const;
     T &operator[](unsigned int index);
-    T &operator[](unsigned int index) const;
+    const T &operator[](unsigned int index) const;
 };
 
 #include "Array.tpp"
